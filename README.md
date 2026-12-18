@@ -5,23 +5,16 @@ ETL process to acquire, process, and update municipal waste collection records f
 > [!IMPORTANT]
 > The project is currently under development. Scripts for creating the database schema and tables are available. The executable starts and exits without importing any data. The operational steps described below reflect the intended behavior. See the [development status](#17-development-status) section for details.
 
+# Author and ownership
+The software is developed by Dr. Andrea Sbrana, Head of the Environmental Information System (SIA) at the Municipality of Pisa.
+
+Copyright © 2026 Municipality of Pisa (Comune di Pisa).
+
 # License
+The software is distributed under the terms of the GNU Affero General Public License, version 3 or later (AGPL-3.0-or-later).
 
-Copyright (c) 2026 Municipality of Pisa (Comune di Pisa).
+You may use, study, modify, and redistribute the software in accordance with the terms of the license.
 
-This software was developed by
-[Dr. Andrea Sbrana](https://github.com/andreasbrana),
-Head of the Environmental Information System Unit (SIA) of
-the Municipality of Pisa.
+The software is distributed in the hope that it will be useful, but without any warranty, even the implied warranty of merchantability or fitness for a particular purpose.
 
-This software is licensed under the GNU Affero General Public
-License, version 3 or any later version (AGPL-3.0-or-later).
-
-See the [LICENSE](LICENSE) file for the full license text.
-
-![Language](https://img.shields.io/badge/Language-C%23-green)
-![Framework](https://img.shields.io/badge/Framework-.NET%204.8-purple)
-![Platform](https://img.shields.io/badge/Platform-Windows-blue)
-![Database](https://img.shields.io/badge/Database-SQL%20Server-red)
-[![License](https://img.shields.io/github/license/andreasbrana/API.Claster?label=License)](LICENSE)
-![Status](https://img.shields.io/badge/Status-Development-orange)
+The full license text is available in the [LICENSE](LICENSE) file. The license covers the source code and its documentation. Publishing the software does not make the personal data processed by the application public.
