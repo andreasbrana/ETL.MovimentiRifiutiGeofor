@@ -2,6 +2,9 @@
 
 ETL process to acquire, process, and update municipal waste collection records from RetiAmbiente’s (the coastal Tuscany waste management company) management system in the Municipality of Pisa’s Environmental Information System.
 
+> [!IMPORTANT]
+> The project is currently under development. Scripts for creating the database schema and tables are available. The executable starts and exits without importing any data. The operational steps described below reflect the intended behavior. See the [development status](#17-development-status) section for details.
+
 # License
 
 Copyright (c) 2026 Municipality of Pisa (Comune di Pisa).
