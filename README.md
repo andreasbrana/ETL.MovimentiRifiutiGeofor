@@ -18,7 +18,7 @@ The software is developed by [Dr. Andrea Sbrana](https://github.com/andreasbrana
 Copyright © 2026 Municipality of Pisa (Comune di Pisa).
 
 ## License
-The software is distributed under the terms of the GNU Affero General Public License, version 3 or later (AGPL-3.0-or-later).
+The software is distributed under the terms of the **GNU Affero General Public License, version 3 or later (AGPL-3.0-or-later)**.
 
 You may use, study, modify, and redistribute the software in accordance with the terms of the license.
 
