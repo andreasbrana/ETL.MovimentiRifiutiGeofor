@@ -1,5 +1,7 @@
 # ETL Movimenti Rifiuti RetiAmbiente
 
+ETL process to acquire, process, and update municipal waste collection records from RetiAmbiente’s (the coastal Tuscany waste management company) management system in the Municipality of Pisa’s Environmental Information System.
+
 # License
 
 Copyright (c) 2026 Municipality of Pisa (Comune di Pisa).
