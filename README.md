@@ -12,12 +12,12 @@ ETL process to acquire, process, and update municipal waste collection records f
 > [!IMPORTANT]
 > The project is currently under development. Scripts for creating the database schema and tables are available. The executable starts and exits without importing any data. The operational steps described below reflect the intended behavior.
 
-# Author and ownership
+## Author and ownership
 The software is developed by [Dr. Andrea Sbrana](https://github.com/andreasbrana), Head of the Environmental Information System (SIA) at the Municipality of Pisa.
 
 Copyright © 2026 Municipality of Pisa (Comune di Pisa).
 
-# License
+## License
 The software is distributed under the terms of the GNU Affero General Public License, version 3 or later (AGPL-3.0-or-later).
 
 You may use, study, modify, and redistribute the software in accordance with the terms of the license.
