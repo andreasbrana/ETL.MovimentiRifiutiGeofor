@@ -1,5 +1,12 @@
 # ETL Movimenti Rifiuti RetiAmbiente
 
+![Language](https://img.shields.io/badge/Language-C%23-green)
+![Framework](https://img.shields.io/badge/Framework-.NET%204.8-purple)
+![Platform](https://img.shields.io/badge/Platform-Windows-blue)
+![Database](https://img.shields.io/badge/Database-SQL%20Server-red)
+[![License](https://img.shields.io/github/license/andreasbrana/API.Claster?label=License)](LICENSE)
+![Status](https://img.shields.io/badge/Status-Development-orange)
+
 ETL process to acquire, process, and update municipal waste collection records from RetiAmbiente’s (the coastal Tuscany waste management company) management system in the Municipality of Pisa’s Environmental Information System.
 
 > [!IMPORTANT]
